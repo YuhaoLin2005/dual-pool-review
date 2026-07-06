@@ -1,5 +1,6 @@
 # Dual-Pool Adversarial Review
 
+> 🧩 **Digital Twin OS · 对抗审查核心模块** — 自我净化闭环的纠错引擎.
 > AI-assisted code & content review using **real people's documented philosophies**, not abstract roles. Fixed pool for depth, random pool for surprise. Manager-curated per task. **Principle-first with confidence levels — never fabricate a quote.**
 
 **Status: Methodology + Reference Implementation** — This repo describes and demonstrates the dual-pool adversarial review methodology. It includes a reference Claude Code skill and pre-sourced persona principles. It is NOT a standalone tool.
